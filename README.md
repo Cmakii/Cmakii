@@ -24,14 +24,14 @@
 
 | Project | Venue | Method | Params / GFLOPs | RTX A6000 Speedup | Energy Saved | ΔPSNR Loss |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| [**TE-STDF**](https://github.com/Cmakii/TE-STDF) | **IEEE ICECS 2026** | Taylor-Expansion Gradient-Guided Structural Pruning | **-68.27%** / **-66.4%** | **+64.1% FPS** | **-39.0%** | **-0.06 dB** |
+| [**TE-STDF**](https://github.com/Cmakii/TE-STDF) | **IEEE OJCAS 2026** | Taylor-Expansion Gradient-Guided Structural Pruning | **-68.27%** / **-66.4%** | **+64.1% FPS** | **-39.0%** | **-0.06 dB** |
 | [**L1-STDF**](https://github.com/Cmakii/L1-STDF) | **SBCCI 2026** | L1-Norm Structured Filter Pruning | **-68.27%** / **-66.4%** | **+65.8% FPS** | **-40.7%** | **-0.10 dB** |
 
 ---
 
 ### Publications
 
-1. **L. C. Linares**, G. Kreisler, D. Palomino, B. Zatt, A. Fiandrotti, and G. Corrêa, *"TE-STDF: Gradient-Guided Structural Pruning for Lightweight Video Enhancement,"* **IEEE 33rd International Conference on Electronics, Circuits and Systems (ICECS)**, 2026. [[Code](https://github.com/Cmakii/TE-STDF)]
+1. **L. C. Linares**, G. Kreisler, D. Palomino, B. Zatt, A. Fiandrotti, and G. Corrêa, *"TE-STDF: Gradient-Guided Structural Pruning for Lightweight Video Enhancement,"* **IEEE 33rd International Conference on Electronics, Circuits and Systems (OJCAS)**, 2026. [[Code](https://github.com/Cmakii/TE-STDF)]
 2. **L. C. Linares**, G. Kreisler, D. Palomino, B. Zatt, A. Fiandrotti, and G. Corrêa, *"L1-STDF: L1-Norm Based Filter Pruning for Efficient Compressed Video Quality Enhancement,"* **39th SBC/SBMicro/IEEE Symposium on Integrated Circuits and Systems Design (SBCCI)**, 2026. [[Paper](https://doi.org/10.1109/SBCCI69725.2026.11706741)] [[Code](https://github.com/Cmakii/L1-STDF)]
 3. G. Kreisler, **L. C. Linares**, D. Palomino, B. Zatt, A. Fiandrotti, and G. Corrêa, *"Low-Complexity Spatio-Temporal Deformable Fusion for Compressed Video Quality Enhancement,"* **IEEE 17th Latin American Symposium on Circuits and Systems (LASCAS)**, 2026.
 4. **L. C. R. Linares**, G. Kreisler, D. Palomino, G. Corrêa, and B. Zatt, *"Evaluation of Coarse-to-Fine Spatio-Temporal Information Fusion (CF-STIF) Network,"* **IEEE 16th Latin American Symposium on Circuits and Systems (LASCAS)**, 2025.
