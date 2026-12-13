@@ -2,6 +2,7 @@
 
 **Control & Automation Engineering · Machine Learning · Video Processing · Software Development**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-cmakii.github.io-38BDF8?style=flat&logo=googlechrome&logoColor=white)](https://cmakii.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis%20Carlos%20Linares-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-carlos-rodrigues-linares-3a2a06290/)
 [![Lattes](https://img.shields.io/badge/CNPq%20Lattes-CV-0055A4?style=flat&logo=academia&logoColor=white)](http://lattes.cnpq.br/5493959441711024)
 [![Email](https://img.shields.io/badge/Email-lcrlinares%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:lcrlinares@gmail.com)
