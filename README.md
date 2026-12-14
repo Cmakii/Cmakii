@@ -15,7 +15,7 @@
 - 💻 **Software Development Intern** at **Contronic Sistemas Automáticos Ltda.**, working on software systems and IT infrastructure.
 - 🔬 **Undergraduate Researcher (CNPq Scholar)** at the **Video Technology Research Group (ViTech, UFPel)** since 2023, in collaboration with **EIDOS Lab (University of Turin)**.
 - 🎓 **B.S. in Control and Automation Engineering** — Federal University of Pelotas (**UFPel**), Brazil (2021–2026).
-- 🎯 **Focus Areas:** Deep learning model compression, structured neural network pruning, compressed video quality enhancement (VQE), and hardware-friendly real-time GPU inference.
+- 🎯 **Focus Areas:** Deep learning model compression, structured neural network pruning, computer vision & video processing, and hardware-friendly real-time GPU inference.
 - 🌐 **Languages:** Portuguese (Native) · English (Fluent) · Spanish (Intermediate)
 
 ---
@@ -33,8 +33,8 @@
 
 1. **L. C. Linares**, G. Kreisler, D. Palomino, B. Zatt, A. Fiandrotti, and G. Corrêa, *"TE-STDF: Gradient-Guided Structural Pruning for Lightweight Video Enhancement,"* **IEEE 33rd International Conference on Electronics, Circuits and Systems (OJCAS)**, 2026. [[Code](https://github.com/Cmakii/TE-STDF)]
 2. **L. C. Linares**, G. Kreisler, D. Palomino, B. Zatt, A. Fiandrotti, and G. Corrêa, *"L1-STDF: L1-Norm Based Filter Pruning for Efficient Compressed Video Quality Enhancement,"* **39th SBC/SBMicro/IEEE Symposium on Integrated Circuits and Systems Design (SBCCI)**, 2026. [[Paper](https://doi.org/10.1109/SBCCI69725.2026.11706741)] [[Code](https://github.com/Cmakii/L1-STDF)]
-3. G. Kreisler, **L. C. Linares**, D. Palomino, B. Zatt, A. Fiandrotti, and G. Corrêa, *"Low-Complexity Spatio-Temporal Deformable Fusion for Compressed Video Quality Enhancement,"* **IEEE 17th Latin American Symposium on Circuits and Systems (LASCAS)**, 2026.
-4. **L. C. R. Linares**, G. Kreisler, D. Palomino, G. Corrêa, and B. Zatt, *"Evaluation of Coarse-to-Fine Spatio-Temporal Information Fusion (CF-STIF) Network,"* **IEEE 16th Latin American Symposium on Circuits and Systems (LASCAS)**, 2025.
+3. G. Kreisler, **L. C. Linares**, D. Palomino, B. Zatt, A. Fiandrotti, and G. Corrêa, *"Low-Complexity Spatio-Temporal Deformable Fusion for Compressed Video Quality Enhancement,"* **IEEE 17th Latin American Symposium on Circuits and Systems (LASCAS)**, 2026. [[Paper](https://ieeexplore.ieee.org/document/11457115)]
+4. **L. C. R. Linares**, G. Kreisler, D. Palomino, G. Corrêa, and B. Zatt, *"Evaluation of Coarse-to-Fine Spatio-Temporal Information Fusion (CF-STIF) Network,"* **IEEE 16th Latin American Symposium on Circuits and Systems (LASCAS)**, 2025. [[Paper](https://ieeexplore.ieee.org/document/10966353)]
 
 ---
 
